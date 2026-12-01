@@ -1,6 +1,6 @@
 # geo-seo-agents
 
-Skill de Kemeny Studio para auditar o implementar GEO/SEO en un sitio web, para que IAs y agentes lo encuentren, lo entiendan y puedan operar con él.
+Skill de Kemeny Studio para auditar o implementar GEO/SEO en un sitio web, para que IAs y agentes lo encuentren, lo recomienden y puedan operar con él.
 
 ## Instalar
 
@@ -22,4 +22,7 @@ npx skills add KemenyStudio/geo-seo-agents -a claude-code -y
 
 ## Contenido
 
-- [`geo-seo-agentes/SKILL.md`](geo-seo-agentes/SKILL.md): el método y las 9 tácticas implementadas en kemenystudio.com.
+- [`geo-seo-agentes/SKILL.md`](geo-seo-agentes/SKILL.md): el método y las 10 tácticas implementadas en kemenystudio.com.
+- [`geo-seo-agentes/references/medir-respuestas.md`](geo-seo-agentes/references/medir-respuestas.md): cómo medir qué recomiendan hoy las IAs ante las preguntas de un comprador.
+
+La parte de medir respuestas toma ideas de [OpenAEO](https://github.com/wespreadjam/openaeo) (MIT).
